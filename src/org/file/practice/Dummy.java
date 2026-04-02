@@ -9,6 +9,7 @@ public class Dummy
 		File file = new File("C:\\Users\\Magesh\\Desktop");
 		File filere = new File("C:\\Users\\Magesh\\Desktop\\Meritlist.pdf");
 		file.renameTo(filere);
+		file.renameTo(paragraph);
 		
 	}
 
